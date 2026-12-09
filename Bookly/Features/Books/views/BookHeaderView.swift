@@ -8,6 +8,8 @@ class BooksHeaderView: UIView{
     let titleLabel = UILabel()
     let textButton = UIButton()
     
+    var onExploreBooks: (() -> Void)?
+    
     override init(frame: CGRect) {
         super.init(frame: frame)
 
@@ -69,7 +71,7 @@ class BooksHeaderView: UIView{
     }
     
     @objc func exploreBooks() {
-        print("Explore Books pressed")
+        onExploreBooks?()
     }
     
 }
