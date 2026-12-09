@@ -32,6 +32,10 @@ class BooksViewController: UIViewController {
                        constant: -20
                    )
                ])
+        headerView.onExploreBooks = {[weak self] in
+            let catalogVC = CatalogViewController()
+            self?.navigationController?.pushViewController(catalogVC, animated: true)
+        }
     }
     
     
